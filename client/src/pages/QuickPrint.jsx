@@ -22,6 +22,7 @@ const QuickPrint = () => {
     // Load templates on mount
     useEffect(() => {
         loadTemplates();
+        console.log("test")
     }, []);
 
     const loadTemplates = async () => {
